@@ -20,8 +20,8 @@ sudo ./qz-20260617.sh
 # 警告: rs274 目录尚未上传 .sh 文件,跳过
 
 #6 更新halqz自定义空间(刘权国)
-sudo chmod 777 ./halqz-test-log.sh
-sudo ./halqz-test-log.sh
+sudo chmod 777 ./halqz-20260604_copy.sh
+sudo ./halqz-20260604_copy.sh
 
 #7 更新halscope示波器(sherman)
 # 警告: halscope 目录尚未上传 .sh 文件,跳过
